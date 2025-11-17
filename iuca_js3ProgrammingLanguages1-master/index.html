@@ -1,0 +1,184 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/core.css">
+    <style>
+        .main_block h1 {
+            color: #FF6347; /* караловый */
+        }
+
+        .slide_cards_container {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .slide_card {
+            width: 250px;
+            padding: 20px;
+            border-radius: 12px;
+            background: rgba(255,99,71,0.1);
+            text-align: center;
+            box-shadow: 0 0 10px rgba(255,99,71,0.4);
+        }
+
+        .slide_card h3 {
+            margin-bottom: 10px;
+            color: #FF6347;
+        }
+
+        .slide_card a {
+            color: #FF6347;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .slide_card a:hover {
+            text-decoration: underline;
+        }
+
+        .block_video h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .inner_block_video iframe {
+            width: 70%;
+            height: 350px;
+        }
+
+        .footer, .modal_content form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .modal_content form input {
+            margin-bottom: 10px;
+            width: 80%;
+        }
+
+        .modal_content {
+            display: flex;
+            justify-content: center;
+        }
+
+        .modal_title, .modal_close {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="wrapper">
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="inner_header">
+                <a href="index.html" class="logotype"><h2>Java<span>Script</span></h2></a>
+                <nav>
+                    <ul class="menu">
+                        <li class="menu_link"><a href="pages/home_works.html">Home Works</a></li>
+                        <li class="menu_link"><a href="pages/lessons.html">Lessons</a></li>
+                        <li class="menu_link"><a href="pages/send_hw.html">Send hw</a></li>
+                    </ul>
+                </nav>
+               
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN BLOCK -->
+    <section class="main_block">
+        <div class="container">
+            <h1><strong>JavaScript</strong> - на самом деле очень легко и просто!</h1>
+            <p>JavaScript считается простым для старта, потому что он понятен, быстро дает видимый результат и позволяет сразу работать в браузере без дополнительной настройки.</p>
+        </div>
+    </section>
+
+    <!-- SLIDER -->
+    <section class="slider_block">
+        <div class="container">
+            <div class="slide_cards_container">
+                <div class="slide_card">
+                    <h3>regular expression</h3>
+                    <p>Простыми словами, регулярное выражение - это набор символов для поиска текста.</p>
+                    <a href="https://developer.mozilla.org/ru/docs/Web/JavaScript/Guide/Regular_expressions" target="_blank">узнать подробнее</a>
+                </div>
+                <div class="slide_card">
+                    <h3>recursion</h3>
+                    <p>Рекурсия — когда функция вызывает сама себя до достижения условия выхода.</p>
+                    <a href="https://learn.javascript.ru/recursion" target="_blank">узнать подробнее</a>
+                </div>
+                <div class="slide_card">
+                    <h3>JSON</h3>
+                    <p>JSON — это текстовый формат для передачи данных между приложениями.</p>
+                    <a href="https://developer.mozilla.org/ru/docs/Learn/JavaScript/Objects/JSON" target="_blank">узнать подробнее</a>
+                </div>
+                <div class="slide_card">
+                    <h3>event loop</h3>
+                    <p>Event loop управляет очередью задач и событием в JavaScript.</p>
+                    <a href="https://highload.today/kak-ustroen-event-loop-v-javascript-parallelnaya-model-i-tsikl-sobytij/" target="_blank">узнать подробнее</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOTTLE -->
+    <section class="botlle">
+        <div class="container">
+            <div class="bottle_inner">
+                <a href="pages/monster.html">
+                    <div class="bowl">
+                        <div class="shadow"></div>
+                        <div class="liquid"></div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="block_video">
+        <div class="container">
+            <h3>Полезный ролик про Event Loop</h3>
+            <div class="inner_block_video">
+                <iframe src="https://youtu.be/377qAu37OTE?si=UCRAemSnmoEUQFME" title="YouTube video player" frameborder="2" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="inner_footer">
+                <h2>Made by</h2>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<!-- MODAL -->
+<div class="modal">
+    <div class="modal_dialog">
+        <div class="modal_content">
+            <form action="#">
+                <div class="modal_close">&times;</div>
+                <div class="modal_title">Мы свяжемся с вами как можно быстрее!</div>
+                <input required placeholder="Ваше имя" name="fullname" type="text" class="modal_input">
+                <input required placeholder="Ваш номер телефона" name="phone_number" type="phone" class="modal_input">
+                <button class="btn btn_dark btn_min">Перезвонить мне</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/modal.js"></script>
+</body>
+</html>
